@@ -31,3 +31,16 @@ Thumbs.db
 # Output logs
 latency_log*.csv
 
+
+# Local provider credentials and personal settings
+.env
+.env.*
+!.env.example
+settings.env
+
+# Runtime data may contain private usage or conversation details
+agent.log
+*.log
+usage_log.csv
+cost_log.csv
+latency_log*.csv
